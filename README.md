@@ -2,17 +2,21 @@
 
 **AI-powered desktop editor for music videos.** Direct a music video the way you'd brief an editor — describe the shots you want and let the built-in AI agent cut, time, and arrange your timeline, then refine everything by hand in a full visual editor.
 
-> This repository hosts the **downloads and release notes** for VideoDirector. Grab the latest build from the [**Releases**](https://github.com/digital9999999/videodirector/releases/latest) page.
+🌐 **Website:** [videodirector.app](https://www.videodirector.app)
+
+> This repository hosts the **downloads and release notes** for VideoDirector. Grab the latest build from the [**Releases**](https://github.com/digital9999999/videodirector/releases/latest) page — no GitHub account required.
 
 ---
 
 ## Download
 
-### [⬇️ Download the latest release](https://github.com/digital9999999/videodirector/releases/latest)
+### [⬇️ Download for macOS (Apple Silicon)](https://github.com/digital9999999/videodirector/releases/latest/download/VideoDirector-mac-arm64.dmg)
 
-| Platform | File |
-|---|---|
-| macOS (Apple Silicon) | `VideoDirector-<version>-arm64.dmg` |
+That link **always points at the newest release** — the file name never changes between versions, so it's safe to hard-link from anywhere (e.g. the website's download button):
+
+```
+https://github.com/digital9999999/videodirector/releases/latest/download/VideoDirector-mac-arm64.dmg
+```
 
 The app also **updates itself** — once installed, open **Settings → Updates** (or the **Update the app** button in the sidebar) and it checks here for the newest release.
 
