@@ -53,6 +53,10 @@ Only use people you have permission to use in your videos. See the [Terms and Co
 
 VideoDirector checks this repository's latest Release for a newer version. When one is available, the in-app updater downloads the installer and opens it for you to finish installing.
 
+## Questions?
+
+Email [support@videodirector.app](mailto:support@videodirector.app).
+
 ---
 
 *VideoDirector is built on the [HyperFrames](https://hyperframes.dev) render engine.*
